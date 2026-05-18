@@ -1,0 +1,20 @@
+## [ Archivos específicos de .NET ]
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## [ Carpetas de herramientas de Visual Studio ]
+.vs/
+
+## [ Base de datos local SQLite ]
+# Ignoramos la base de datos de producción/pruebas local para evitar conflictos
+PlanificadorActividades.db
+
+Integrantes.txt
+
+## [ Publicaciones y logs ]
+*.log
+PlanificadorActividadesLog.txt
